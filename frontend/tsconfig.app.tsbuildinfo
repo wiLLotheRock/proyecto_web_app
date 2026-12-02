@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/types.ts","./src/vite-env.d.ts","./src/api/client.ts","./src/components/challengeoverlay.tsx","./src/screens/addmaterialscreen.tsx","./src/screens/coursesscreen.tsx","./src/screens/dashboardscreen.tsx","./src/screens/distractionfilterscreen.tsx","./src/screens/microstudysessionscreen.tsx"],"version":"5.6.3"}
